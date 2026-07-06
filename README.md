@@ -319,6 +319,7 @@ Tools for measuring, analyzing, and optimizing AI Visibility.
 
 ### SEO & Content (GEO-relevant)
 
+- [AnswerLens](https://app.sfdj.net/) — B2B SaaS public-evidence audit for crawlable pages, metadata, pricing, comparison pages, proof, and llms.txt
 - [Schema.org](https://schema.org) — Structured data vocabulary for entity markup
 - [Google Rich Results Test](https://search.google.com/test/rich-results) — Validate structured data implementation
 - [Screaming Frog](https://www.screamingfrog.co.uk/seo-spider/) — Technical SEO auditing
