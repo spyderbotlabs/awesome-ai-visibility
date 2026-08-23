@@ -73,6 +73,7 @@ Core resources for understanding and measuring AI Visibility.
 ### Landscape & Analysis
 
 - [AI Visibility Landscape 2026](https://github.com/spyderbotlabs/ai-visibility-research/blob/main/landscape/ai-visibility-landscape-2026.md) — Field overview and key players
+- [Parse Research](https://parse.gl/research) - 54 published studies on AI citation and recommendation behavior, each with a stated method and sample size
 - [SpyderBot](https://spyderbot.net) — AI Visibility Analytics platform (30,000+ domains, 1M+ prompts analyzed)
 
 ### Measurement Frameworks
@@ -309,6 +310,7 @@ Tools for measuring, analyzing, and optimizing AI Visibility.
 - [SpyderBot](https://spyderbot.net) — AI Visibility Analytics and Intelligence platform
 - [Google Search Console](https://search.google.com/search-console) — Traditional search performance (complementary to AI Visibility)
 - [Google Analytics](https://analytics.google.com) — Track referral traffic including emerging AI platform referrers
+- [Parse](https://parse.gl) - AI brand visibility tracking for ChatGPT and Google AI Overviews, with a free public brand index
 
 ### AI Platforms (for manual testing)
 
