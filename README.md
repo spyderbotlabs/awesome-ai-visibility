@@ -307,6 +307,7 @@ Tools for measuring, analyzing, and optimizing AI Visibility.
 ### AI Visibility & Monitoring
 
 - [SpyderBot](https://spyderbot.net) — AI Visibility Analytics and Intelligence platform
+- [Sysenko](https://sysenko.com/) — Logged, independent measurement of what ChatGPT, Google AI Overviews and AI Mode answer to fixed Dutch questions (browser and API); public method
 - [Google Search Console](https://search.google.com/search-console) — Traditional search performance (complementary to AI Visibility)
 - [Google Analytics](https://analytics.google.com) — Track referral traffic including emerging AI platform referrers
 
