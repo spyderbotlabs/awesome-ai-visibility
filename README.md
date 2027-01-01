@@ -337,6 +337,7 @@ Tools for measuring, analyzing, and optimizing AI Visibility.
 
 Public datasets relevant to AI Visibility research.
 
+- [ChatGPT Answers About Local Businesses](https://tokino.ai/study/classroom) — Open CC BY 4.0 CSV of counts from 1,898 ChatGPT answers about local businesses, supporting comparisons of prompt wording, answer length, links and review mentions.
 - [Common Crawl](https://commoncrawl.org) — Web crawl data used in many LLM training pipelines
 - [Wikipedia Dumps](https://dumps.wikimedia.org) — Encyclopedia data influencing entity knowledge
 - [MS MARCO](https://microsoft.github.io/msmarco/) — Human-generated queries and answers for passage retrieval
